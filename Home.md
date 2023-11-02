@@ -1,3 +1,7 @@
+## 개요
+> 개발 기간
+- 231102 ~
+
 ## Commit message convention
 
 타입 | 상세
